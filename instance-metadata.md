@@ -6,4 +6,4 @@
 - curl http://169.254.169.254/opc/v1/instance/metadata/<"key-name">/
 
 ## oci cli extention
-`oci-metadata`
+`oci-metadata --json`
