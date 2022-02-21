@@ -1,0 +1,1 @@
+- Bastion can not be created in a subnet with less than 4 IPs available.
