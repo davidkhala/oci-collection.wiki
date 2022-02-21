@@ -1,2 +1,3 @@
 - Bastion can not be created in a subnet with less than 4 IPs available.
 - On instance Oracle Cloud Agent, enabling Bastion plugin is required to let Bastion Service to create a session towards the instance
+- To create a Managed SSH session, the VCN must include a service gateway  and a route rule for the service gateway.
