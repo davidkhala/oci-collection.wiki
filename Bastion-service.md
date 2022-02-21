@@ -1,1 +1,2 @@
 - Bastion can not be created in a subnet with less than 4 IPs available.
+- On instance Oracle Cloud Agent, Bastion plugin is required to let Bastion Service to access
