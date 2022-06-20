@@ -10,6 +10,9 @@ requires
 - Command orchestration is not supported.
 
 [Reference](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/runningcommands.htm)
+- troubleshoot
+  - log in `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
+  - `sudo systemctl restart oracle-cloud-agent`
 ## instance metadata
 [Document](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/gettingmetadata.htm)
 
