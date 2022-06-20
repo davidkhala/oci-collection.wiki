@@ -1,5 +1,12 @@
 ## Run commands
-
+requires
+- Enable Plugin `Compute Instance Run Command` managed by Oracle Cloud Agent
+- One of supported OS [Oracle Linux, CentOS, Windows Server]
+- timeout for a script: The default is one hour. The maximum is 24 hours.
+- Default parrallel: 2, up to 5 maximum 
+   - To change the default, update the run command configuration file in `cat /etc/oracle-cloud-agent/plugins/runcommand/config.yml`
+- Command orchestration is not supported.
+- 
 ## instance metadata
 [Document](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/gettingmetadata.htm)
 
