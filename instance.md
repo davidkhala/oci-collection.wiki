@@ -7,7 +7,8 @@ requires
 - Default parrallel: 2, up to 5 maximum 
    - To change the default, update the run command configuration file in `cat /etc/oracle-cloud-agent/plugins/runcommand/config.yml`
 - Command orchestration is not supported.
-- 
+
+[Reference](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/runningcommands.htm)
 ## instance metadata
 [Document](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/gettingmetadata.htm)
 
