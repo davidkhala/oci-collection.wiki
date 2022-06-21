@@ -1,0 +1,3 @@
+## Reset environment
+`csreset --all`
+
