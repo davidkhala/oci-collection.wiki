@@ -1,3 +1,3 @@
 ## Reset environment
-`csreset --all`
+`echo y | csreset --all`
 
