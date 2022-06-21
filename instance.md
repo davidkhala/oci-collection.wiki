@@ -1,7 +1,7 @@
 ## Run commands
 requires
 - Enable Plugin `Compute Instance Run Command` managed by Oracle Cloud Agent
-- IAM: `Allow <principal> to manage instance-agent-command-family in compartment <compartment>`
+- IAM: `Allow dynamic-group <instance principal dynamic group> to use instance-agent-command-execution-family in TENANCY where request.instance.id=target.instance.id`
   - Debug by `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
 - One of supported OS [Oracle Linux, CentOS, Windows Server]
 - timeout for a script: The default is one hour. The maximum is 24 hours.
