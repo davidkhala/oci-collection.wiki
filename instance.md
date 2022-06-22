@@ -4,7 +4,9 @@ requires
 - IAM: `Allow dynamic-group <instance principal dynamic group> to use instance-agent-command-execution-family in TENANCY where request.instance.id=target.instance.id`
   - Debug by `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
 [Reference](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/runningcommands.htm)
-- troubleshoot
+
+
+### Troubleshoot
   - log in `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
   - `sudo systemctl restart oracle-cloud-agent`
 ### limitation
