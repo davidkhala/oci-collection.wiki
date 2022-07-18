@@ -1,4 +1,6 @@
 Welcome to the oci-collection wiki!
+## validate credential
+- CLI: `oci iam compartment list`
 
 ## Linked projects
 - [nodejs](https://github.com/davidkhala/oci-nodejs-collection)
