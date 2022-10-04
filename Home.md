@@ -1,6 +1,4 @@
 Welcome to the oci-collection wiki!
-## validate credential
-- CLI: `oci iam compartment list`
 
 ## Linked projects
 
