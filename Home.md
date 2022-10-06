@@ -22,8 +22,6 @@ Oracle Database
 - [ODB Data Safe](https://github.com/davidkhala/oracle-data-safe-utils)
 - [ODB install guide](https://github.com/davidkhala/oracle-database-install-guide)
 
-## Reference
-- [Annoucement: RSA and ECDSA](https://blogs.oracle.com/cloudsecurity/post/announcing-asymmetric-keys-support-in-oracle-cloud-infrastructure-vault)
 
 
 
