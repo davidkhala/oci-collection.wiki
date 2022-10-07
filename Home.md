@@ -20,7 +20,7 @@ Oracle Database
 - [index](https://github.com/davidkhala/oracle-database-collection)
 - [nodejs for databases](https://github.com/davidkhala/node-databases)
 - [ODB Data Safe](https://github.com/davidkhala/oracle-data-safe-utils)
-- [ODB install guide](https://github.com/davidkhala/oracle-database-install-guide)
+
 
 
 
