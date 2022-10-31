@@ -1,0 +1,1 @@
+USD-HKD fix exchange rate: 7.849
