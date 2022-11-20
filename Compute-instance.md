@@ -5,13 +5,13 @@ requires
   - Debug by `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
 [Reference](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/runningcommands.htm)
 
-
-## Troubleshoot
+Troubleshoot
   - log in `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
   - `sudo systemctl restart oracle-cloud-agent`
-# limitation
+
+limitation
 - instance use a systemd service(oracle-cloud-agent) to poll command, but the interval is 180s
-- Supported OS [Oracle Linux, CentOS, Windows Server]
+- Supported OS [Oracle Linux, CentOS, Windows Server]. **Ubuntu** are **NOT** supported
 - timeout for a script: The default is one hour. The maximum is 24 hours.
 - Default parrallel: 2, up to 5 maximum 
    - To change the default, update the run command configuration file in `cat /etc/oracle-cloud-agent/plugins/runcommand/config.yml`
@@ -19,12 +19,12 @@ requires
 # Instance metadata
 [Document](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/gettingmetadata.htm)
 
-## Endpoints
+Endpoints
 - curl http://169.254.169.254/opc/v1/instance/
 - curl http://169.254.169.254/opc/v1/instance/metadata/
 - curl http://169.254.169.254/opc/v1/instance/metadata/<"key-name">/
 
-## oci cli extention
+oci cli extention
 `oci-metadata --json`
 
 # Post disk resize
@@ -38,7 +38,7 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevda | cut -d
 After console connection established, you are required to input login password, then before console connection, you need to change password of user in advanced in normal terminal. If you haven't do so:
 - Ubuntu 20
   1. Reboot the instance from the Console while keep Console Connection terminal open
-  2. When the reboot process starts, in the terminal window, press `Esc` of `F5`? repeatedly until a menu appears
+  2. When the reboot process starts, in the terminal window, press `Esc` repeatedly until a menu appears (`F5` is the browser default Refresh shortcut)
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
