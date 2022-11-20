@@ -6,25 +6,25 @@ requires
 [Reference](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/runningcommands.htm)
 
 
-### Troubleshoot
+## Troubleshoot
   - log in `tail -f /var/log/oracle-cloud-agent/plugins/runcommand/runcommand.log`
   - `sudo systemctl restart oracle-cloud-agent`
-### limitation
+# limitation
 - instance use a systemd service(oracle-cloud-agent) to poll command, but the interval is 180s
 - Supported OS [Oracle Linux, CentOS, Windows Server]
 - timeout for a script: The default is one hour. The maximum is 24 hours.
 - Default parrallel: 2, up to 5 maximum 
    - To change the default, update the run command configuration file in `cat /etc/oracle-cloud-agent/plugins/runcommand/config.yml`
 - Command orchestration is not supported.
-## instance metadata
+# Instance metadata
 [Document](https://docs.oracle.com/en-us/iaas/Content/Compute/Tasks/gettingmetadata.htm)
 
-### Endpoints
+## Endpoints
 - curl http://169.254.169.254/opc/v1/instance/
 - curl http://169.254.169.254/opc/v1/instance/metadata/
 - curl http://169.254.169.254/opc/v1/instance/metadata/<"key-name">/
 
-### oci cli extention
+## oci cli extention
 `oci-metadata --json`
 
 # Post disk resize
@@ -34,3 +34,8 @@ sudo dd iflag=direct if=/dev/oracleoci/oraclevda of=/dev/null count=1
 echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevda | cut -d'/' -f 2`/device/rescan
 ```
 
+# Console Connection
+After console connection established, you are required to input login password, then before console connection, you need to change password of user in advanced in normal terminal. If you haven't do so:
+- Ubuntu
+- Oracle Linux
+- SUSE
