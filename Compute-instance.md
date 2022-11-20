@@ -39,13 +39,17 @@ After console connection established, you are required to input login password, 
 - Ubuntu 20
   1. Reboot the instance from the Console while keep Console Connection terminal open
   2. When the reboot process starts, in the terminal window, press `Esc` once only after stop completed and a blank cursor flashing
-    - `F5` is the browser default Refresh shortcut
-    - If click `Esc` repeatedly too early, it will go to `Boot Manager` console, then you have to try again
-    - If click `Esc` repeatedly, you will go too far to `GRUB` command mode. In this case, run `normal` command to back to GRUB console mode
+      - `F5` is the browser default Refresh shortcut
+      - If click `Esc` repeatedly too early, it will go to `Boot Manager` console, then you have to try again
+      - If click `Esc` repeatedly, you will go too far to `GRUB` command mode. In this case, run `normal` command to back to GRUB console mode
   3. `E` to edit the grub entry `ubuntu`. 
   4. In edit mode, use the down arrow key to scroll down through the entries until you reach the line that starts with `linuxefi` or `linux`.
   5. Add `init=/bin/bash` to end of that line
-  6. save the change by entering the keyboard shortcut **CTRL+X**.
+  6. save the temporary change by entering the keyboard shortcut CTRL+X. Your change will not persist in next boot
+  7. Remount filesystem for root in rescue mode. `/bin/mount -o remount, rw /`
+  8. [ready to use here. Do your task]
+  9. Post-task, run `exec /usr/lib/systemd/systemd`
+  10. Reboot from command. `/usr/sbin/reboot -f`
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
