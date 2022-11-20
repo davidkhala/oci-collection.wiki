@@ -38,4 +38,6 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevda | cut -d
 After console connection established, you are required to input login password, then before console connection, you need to change password of user in advanced in normal terminal. If you haven't do so:
 - Ubuntu
 - Oracle Linux
+  - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
+
 - SUSE
