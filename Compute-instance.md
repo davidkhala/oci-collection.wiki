@@ -36,7 +36,9 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevda | cut -d
 
 # Console Connection
 After console connection established, you are required to input login password, then before console connection, you need to change password of user in advanced in normal terminal. If you haven't do so:
-- Ubuntu
+- Ubuntu 20
+  1. Reboot the instance from the Console while keep Console Connection terminal open
+  2. When the reboot process starts, in the terminal window, press `Esc` of `F5`? repeatedly until a menu appears
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
