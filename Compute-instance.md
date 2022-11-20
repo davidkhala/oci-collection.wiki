@@ -38,7 +38,13 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevda | cut -d
 After console connection established, you are required to input login password, then before console connection, you need to change password of user in advanced in normal terminal. If you haven't do so:
 - Ubuntu 20
   1. Reboot the instance from the Console while keep Console Connection terminal open
-  2. When the reboot process starts, in the terminal window, press `Esc` repeatedly until a menu appears (`F5` is the browser default Refresh shortcut)
+  2. When the reboot process starts, in the terminal window, press `Esc` once only after stop completed and a blank cursor flashing
+    - `F5` is the browser default Refresh shortcut
+    - If click `Esc` repeatedly too early, it will go to `Boot Manager` console, then you have to try again
+    - If click `Esc` repeatedly, you will go too far to `GRUB` command mode. In this case, run `normal` command to back to GRUB console mode
+  3. `E` to edit the grub entry. 
+  4. In edit mode, use the down arrow key to scroll down through the entries until you reach the line that starts with `linuxefi` or `linux`.
+  5. Add `init=/bin/bash` to end of that line
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
