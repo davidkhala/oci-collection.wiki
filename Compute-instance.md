@@ -42,9 +42,10 @@ After console connection established, you are required to input login password, 
     - `F5` is the browser default Refresh shortcut
     - If click `Esc` repeatedly too early, it will go to `Boot Manager` console, then you have to try again
     - If click `Esc` repeatedly, you will go too far to `GRUB` command mode. In this case, run `normal` command to back to GRUB console mode
-  3. `E` to edit the grub entry. 
+  3. `E` to edit the grub entry `ubuntu`. 
   4. In edit mode, use the down arrow key to scroll down through the entries until you reach the line that starts with `linuxefi` or `linux`.
   5. Add `init=/bin/bash` to end of that line
+  6. save the temporary change by entering the keyboard shortcut **CTRL+X**. Your change will not persist in next boot
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
