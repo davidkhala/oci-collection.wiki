@@ -45,7 +45,7 @@ After console connection established, you are required to input login password, 
   3. `E` to edit the grub entry `ubuntu`. 
   4. In edit mode, use the down arrow key to scroll down through the entries until you reach the line that starts with `linuxefi` or `linux`.
   5. Add `init=/bin/bash` to end of that line
-  6. save the temporary change by entering the keyboard shortcut **CTRL+X**. Your change will not persist in next boot
+  6. save the change by entering the keyboard shortcut **CTRL+X**.
 - Oracle Linux
   - [official support document](https://docs.oracle.com/en-us/iaas/Content/Compute/References/serialconsole.htm#four)
 
