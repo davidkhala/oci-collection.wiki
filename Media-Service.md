@@ -1,0 +1,1 @@
+https://blogs.oracle.com/cloud-infrastructure/post/stream-video-using-oci-media-services
