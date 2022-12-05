@@ -8,6 +8,7 @@ Welcome to the oci-collection wiki!
 - [python for OCI](https://github.com/davidkhala/oci-python-collection)
 - [fn](https://github.com/davidkhala/fn-collections)
 - [Oracle Linux](https://github.com/davidkhala/oracle-linux-utils)
+- [Media Service]()
 ### Oracle PaaS
 - [index](https://github.com/davidkhala/oracle-PaaS-collection)
 
