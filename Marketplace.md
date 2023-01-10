@@ -1,5 +1,5 @@
-# Grafana marketplace
-- There are also a number of pre-built dashboards for monitoring most OCI components available on the Grafana marketplace
+# Grafana dashboards marketplace
+- There are also a number of [pre-built dashboards](https://grafana.com/grafana/dashboards/?search=OCI) for monitoring most OCI components available
 ## OpenVPN
 - default port `943`
 - Admin  UI: https://<ip>:943/admin
