@@ -2,8 +2,8 @@
 - There are also a number of [pre-built dashboards](https://grafana.com/grafana/dashboards/?search=OCI) for monitoring most OCI components available
 ## OpenVPN
 - default port `943`
-- Admin  UI: https://<ip>:943/admin
-- Client UI: https://<ip>:943/
+- Admin  UI: https://\<FQDN\>:943/admin
+- Client UI: https://\<FQDN\>:943/
 ### Change the random generated default password for your openvpn administrative user
 1. Sign in to the Admin Web UI.
 2. Click **User Management > User Permissions**.
