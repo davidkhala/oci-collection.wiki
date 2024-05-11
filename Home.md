@@ -2,7 +2,7 @@ Welcome to the oci-collection wiki!
 
 ## Linked projects
 
-### OCI
+### IaaS
 - [nodejs for OCI](https://github.com/davidkhala/oci-nodejs-collection)
 - [CLI for OCI](https://github.com/davidkhala/oci-cli-utils)
 - [python for OCI](https://github.com/davidkhala/oci-python-collection)
@@ -10,7 +10,7 @@ Welcome to the oci-collection wiki!
 - [Oracle Linux](https://github.com/davidkhala/oracle-linux-utils)
 - [oci-designer-toolkit](https://github.com/oracle/oci-designer-toolkit)
 
-### Oracle PaaS
+### PaaS
 - [index](https://github.com/davidkhala/oracle-PaaS-collection)
 
 Oracle Blockchain
@@ -24,6 +24,7 @@ Oracle Database
 - [ODB Data Safe](https://github.com/davidkhala/oracle-data-safe-utils)
 
 
-
+Mysql
+- [wiki](https://github.com/davidkhala/mysql-toolset/wiki/oci)
 
 
