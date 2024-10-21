@@ -1,3 +1,7 @@
+`hostnamectl` info
+- Hardware Vendor: QEMU
+- Hardware Model: KVM Virtual Machine
+
 # Run commands
 requires
 - Enable Plugin `Compute Instance Run Command` managed by Oracle Cloud Agent
