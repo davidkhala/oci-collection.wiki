@@ -23,6 +23,9 @@ Oracle Database
 - [nodejs for databases](https://github.com/davidkhala/node-databases)
 - [ODB Data Safe](https://github.com/davidkhala/oracle-data-safe-utils)
 
+BigData
+- [Data Lake](https://github.com/davidkhala/oci-datalake)
+
 
 Mysql
 - [wiki](https://github.com/davidkhala/mysql-toolset/wiki/oci)
